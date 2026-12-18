@@ -1,0 +1,275 @@
+{
+  "_comment": "《小猪的秘密计划》独立配置文件。所有个人内容集中在此，替换即可生效；留空/false 的音频或照片会自动使用占位流程。",
+
+  "birthday": {
+    "nickname": "萱萱宝贝",
+    "age": 20,
+    "lunarMonth": 12,
+    "lunarMonthName": "腊月",
+    "lunarDay": 12,
+    "lunarText": "农历腊月十二",
+    "since": "2022.09",
+    "sinceText": "2022年9月",
+    "relation": "高中同学 · 好朋友"
+  },
+
+  "characters": {
+    "dog": { "name": "小狗", "persona": "萱萱", "desc": "温柔 · 淡定 · 呆萌" },
+    "pig": { "name": "小猪", "persona": "我", "desc": "活泼 · 有趣 · 偶有搞怪" }
+  },
+
+  "theme": {
+    "cream": "#FFF5DF",
+    "sage": "#A8C5A0",
+    "forest": "#52765B",
+    "caramel": "#B98968",
+    "winterBlue": "#C9DDE8",
+    "lampYellow": "#FFD995",
+    "darkBrown": "#654936"
+  },
+
+  "idol": {
+    "name": "张真源",
+    "posterImage": "photos/idol/idol03.jpg",
+    "posterCaption": "张真源 03",
+    "photoImage": "photos/idol/idol01.jpg",
+    "photoCaption": "张真源 01",
+    "extraImage": "photos/idol/idol02.jpg",
+    "extraCaption": "张真源 02"
+  },
+
+  "photos": [
+    {
+      "id": "memory01",
+      "image": "photos/memories/memory01.jpg",
+      "fallback": "games/sticker_puzzle.webp",
+      "date": "我们的合照 01",
+      "caption": "我们的合照 01",
+      "placeholder": false
+    },
+    {
+      "id": "memory02",
+      "image": "photos/memories/memory02.jpg",
+      "fallback": "games/sticker_claw.webp",
+      "date": "我们的合照 02",
+      "caption": "我们的合照 02",
+      "placeholder": false
+    },
+    {
+      "id": "memory03",
+      "image": "photos/memories/memory03.jpg",
+      "fallback": "games/sticker_quiz.webp",
+      "date": "我们的合照 03",
+      "caption": "我们的合照 03",
+      "placeholder": false
+    },
+    {
+      "id": "memory04",
+      "image": "photos/memories/memory04.jpg",
+      "fallback": "scenes/portrait.webp",
+      "date": "我们的合照 04",
+      "caption": "我们的合照 04",
+      "placeholder": false
+    }
+  ],
+
+  "quiz": {
+    "intro": "脑筋急转弯 · 轻松一下",
+    "questions": [
+      {
+        "q": "什么东西明明是你的，别人却用得比你多？",
+        "options": ["名字", "手机", "影子"],
+        "answer": 0,
+        "hint": "别人叫你时会用到。",
+        "rightText": "对，是名字～",
+        "wrongText": "差一点，再想想"
+      },
+      {
+        "q": "什么东西越洗越脏？",
+        "options": ["毛巾", "水", "肥皂"],
+        "answer": 1,
+        "hint": "它帮你洗掉了脏东西。",
+        "rightText": "没错，就是水～",
+        "wrongText": "差一点，再想想"
+      },
+      {
+        "q": "什么布剪不断？",
+        "options": ["棉布", "瀑布", "麻布"],
+        "answer": 1,
+        "hint": "它不在衣柜里，在风景里。",
+        "rightText": "答对啦，是瀑布～",
+        "wrongText": "差一点，再想想"
+      }
+    ],
+    "rightText": "答对啦～",
+    "wrongText": "差一点，再想想",
+    "hintText": "给你一个提示",
+    "hintButton": "给我提示"
+  },
+
+  "audio": {
+    "bgm": {
+      "src": "audio/bgm/main.mp3",
+      "main": "audio/bgm/main.mp3",
+      "letter": "audio/bgm/main.mp3",
+      "celebration": "audio/bgm/main.mp3",
+      "volume": 0.45,
+      "loop": true
+    },
+    "voice": {
+      "wish": { "src": "audio/voice/happy-birthday.mp3", "volume": 1.0 },
+      "happy": { "src": "", "volume": 1.0 }
+    },
+    "muteDefault": false,
+    "duckRatio": 0.12,
+    "duckInSeconds": 0.5,
+    "duckOutSeconds": 0.8,
+    "voiceMissingGraceMs": 1200
+  },
+
+  "letter": {
+    "title": "写给你的一封信",
+    "signature": "—— 一直记得你的小猪",
+    "signatureDate": "2026"
+  },
+
+  "finale": {
+    "title": "萱萱宝贝",
+    "subtitle": "20岁生日快乐！",
+    "english": "Happy 20th Birthday",
+    "polaroidTitle": "萱萱的20岁生日",
+    "polaroidDate": "农历腊月十二",
+    "emptyFrameText": "下次见面，再拍一张吧。",
+    "portraitImage": "",
+    "portraitFallback": "scenes/portrait.webp",
+    "signature": "小猪 敬上",
+    "wishLine": "愿你的二十岁，被温柔和好运接住。",
+    "keepsakeNote": "下次见面，再拍一张吧。"
+  },
+
+  "ending": {
+    "buttons": {
+      "replay": "再看一次相册",
+      "birthday": "再过一次生日"
+    }
+  },
+
+  "verification": {
+    "receiverLabel": "收件人",
+    "signPrompt": "请萱萱宝贝签收",
+    "inputPlaceholder": "输入你的名字",
+    "submitLabel": "签收快递",
+    "correctTitle": "签收成功！",
+    "correctText": "这份生日快递，正式交到你手上啦。",
+    "emptyText": "先写上名字呀～",
+    "shortText": "名字有点短，再写写？",
+    "wrongText": "先写上名字呀～",
+    "acceptedNames": ["萱萱宝贝", "郑芷萱", "萱萱", "芷萱", "萱"],
+    "mismatchText": "咦，写的是谁呀？再想想～",
+    "useAnywayLabel": "就用这个名字签收",
+    "notSelfText": ["……", "你尾巴都露出来了。"]
+  },
+
+  "knock": {
+    "knock": "咚咚咚！",
+    "ask": "请问是萱萱宝贝本人吗？",
+    "options": ["是我本人", "不是，她不在家"]
+  },
+
+  "cabin": {
+    "lines": {
+      "albumIntro": ["给你带了个好东西！", "什么东西？"],
+      "idolFirst": "又看他呀？",
+      "idolThird": "好啦好啦，知道你喜欢。",
+      "cocoa": "热可可趁热喝～",
+      "fireplace": "壁炉边最暖和。",
+      "dog": ["……（歪了歪头）", "小狗好像在等你坐下。"],
+      "record": "唱片机转起来啦。"
+    }
+  },
+
+  "album": {
+    "title": "小狗和小猪的那些年",
+    "sinceLabel": "Since 2022.09",
+    "lines": {
+      "intro": ["这里面都是我们的照片。", "来看看你还记得多少～", "嘿嘿，先从拼图开始吧。"],
+      "start": "看看你还记得多少",
+      "puzzleHint": "把照片拼回原位",
+      "clawHint": "抓一个喜欢的玩偶",
+      "quizHint": "活动一下脑筋",
+      "catchHint": "接住掉下来的好运",
+      "cleared": "拼好啦！",
+      "allClear": ["四张照片都解锁啦！", "接着往下看吧。"],
+      "puzzlePreview": ["先记住这张照片的样子～"],
+      "restart": "再玩一次",
+      "skip": "先跳过",
+      "skipConfirm": ["跳过也能拿到这张照片，不过真的不多玩一下吗？"],
+      "photoUnlocked": "这张照片归你啦！"
+    },
+    "claw": {
+      "moves": 0,
+      "hint": "左右移动爪子，对准后按抓取",
+      "pigLine": "怎么把我也抓走了！",
+      "dogLine": "抓到啦！",
+      "missLine": "差一点点～再试一次",
+      "autoAssistLine": "小猪帮你校准一下～",
+      "grabLabel": "抓取"
+    },
+    "catch": {
+      "duration": 30,
+      "target": 20,
+      "hint": "拖动小狗，接住掉下来的礼物和好运",
+      "points": { "strawberry": 1, "cake": 1, "clover": 2, "gift": 3, "ticket": 5 },
+      "negativeLine": "哎呀，这个不要接！",
+      "winLine": "接住20岁的好运啦！"
+    }
+  },
+
+  "story": {
+    "afterLetter": {
+      "ask": ["看完了吗？", "偷偷哭鼻子了？"],
+      "options": ["才没有！", "有一点点"],
+      "replies": ["好好好，知道你最坚强。", "好啦，抱一下。"],
+      "next": ["走吧！", "今天最重要的事还没做呢！"]
+    },
+    "greenhouse": {
+      "hint": "推开花房的门"
+    },
+    "cake": {
+      "steps": ["给蛋糕加装饰", "插上20岁的蜡烛", "点亮蜡烛", "许个愿吧"],
+      "decorDone": "装饰好啦！",
+      "candleDone": "蜡烛插好了！",
+      "litDone": "亮了！",
+      "wishButton": "我许好啦",
+      "voice1Hint": "听听小猪想对你说的话",
+      "voice2Hint": "生日快乐！",
+      "blowDone": "呼——",
+      "decorHint": "拖动装饰，给蛋糕加点料",
+      "dragHint": "按住装饰可以拖动位置，摆好啦再插蜡烛",
+      "undoLabel": "撤销",
+      "resetLabel": "重置",
+      "finishDecorLabel": "摆好啦，插蜡烛",
+      "lightHint": "点一点蜡烛，或者拖动小火苗点燃它",
+      "replayVoiceLabel": "再听一遍",
+      "wishPrompt": "闭上眼睛，认真许个愿吧。",
+      "blowPrompt": "对着手机轻轻吹一口气吧！",
+      "micBlowLabel": "用麦克风吹气",
+      "holdBlowLabel": "长按屏幕吹气",
+      "holdBlowHint": "按住屏幕不要松手，鼓起腮帮子吹～",
+      "micRequesting": "正在请麦克风帮忙听一听……",
+      "micDenied": "麦克风没打开也没关系，长按屏幕也能吹灭蜡烛。",
+      "micUnsupported": "这里用不了麦克风，长按屏幕吹气吧。",
+      "micNoise": "周围有点吵，直接长按屏幕吹气吧。",
+      "micRetry": "再试一次",
+      "micFallbackHint": "也可以随时长按屏幕吹气",
+      "blowDetecting": "呼——再吹一口气……",
+      "happyPlaying": "小猪在给你唱生日歌～",
+      "dimHint": "灯光暗下来啦，烛光照着小狗的脸"
+    },
+    "photo": {
+      "lines": ["最后一次，看看这张画吧。", "下次见面，再拍一张吧。"],
+      "shutter": "咔嚓！",
+      "countdown": ["3", "2", "1"]
+    }
+  }
+}
